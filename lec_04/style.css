@@ -1,0 +1,45 @@
+body{
+    background-color: bisque;
+    padding-top: 130px;
+}
+.Header1{
+    color: black;
+    text-align: center;
+    border: 5px solid rgb(74, 32, 202);
+    border-radius: 30px;
+    padding-top: 30px;
+    font-size: large;
+    font-stretch: expanded;
+
+}
+.Header2{
+    color: black;
+    text-align: center;
+    border: solid rgb(51, 35, 174) 5px;
+    border-radius: 30px;
+    padding-top: 30px;
+    margin-top: 20px;
+    font-size: large;
+    font-stretch: expanded;
+}
+.Header3{
+    color: black;
+    text-align: center;
+    border: rgb(39, 18, 176) solid 5px;
+    border-radius: 30px;
+    padding-top: 30px;
+    font-size: large;
+    font-stretch: expanded;
+}
+.btn{
+    color: blue;
+    text-align: center;
+    border: solid yellow 5px;
+    border-radius:5px;
+    padding-top: 5px;
+    font-weight: bold;
+    padding-bottom: 5px;
+    margin-top: 100px;
+    font-size: x-large;
+    
+}

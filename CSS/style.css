@@ -1,0 +1,28 @@
+body{
+    background-color:pink;
+    text-align:center;
+}
+.Header{
+    text-align:center;
+    color:black;
+    text-decoration:underline;
+    font-size:60px;
+}
+#Header2{
+    text-align:center;
+    color:violet;
+    text-decoration:underline;
+    font-size:30px;
+}
+.p{
+    text-align:center;
+    color:white;
+    font-family: "Playwrite NZ", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+.img{
+   text-align:center;
+   border-radius:50%;
+}
